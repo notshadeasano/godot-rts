@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b61le770fhyrs"]
+
+[ext_resource type="PackedScene" uid="uid://ci0cpql4voth8" path="res://Game/Unit/Base/unit_base.tscn" id="1_f1vof"]
+[ext_resource type="Script" uid="uid://cobfa0132ev7a" path="res://Game/Unit/Ai/unit_ai.gd" id="2_dlex8"]
+[ext_resource type="Texture2D" uid="uid://ddkupda54oyts" path="res://Assets/Sprites/Characters/tile_0122.png" id="2_o665v"]
+
+[node name="Unit_Ai" unique_id=815926762 groups=["Unit", "UnitAi"] instance=ExtResource("1_f1vof")]
+move_speed = 25.0
+attack_range = 30.0
+attack_rate = 1.0
+attack_damage = 5
+team = 1
+
+[node name="Ai" type="Node" parent="." index="0" unique_id=1139271144 groups=["UnitAi"]]
+script = ExtResource("2_dlex8")
+
+[node name="Sprite" parent="." index="1" unique_id=2123251501]
+texture = ExtResource("2_o665v")
